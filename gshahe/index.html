@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>g沙盒网页版入口_免下载在线体验_沙盒游戏入口指南</title>
+<meta name="description" content="g沙盒网页版入口导航页，汇总免下载在线体验方式、浏览器运行要求、常见问题与沙盒玩法技巧，帮助玩家快速找到可用的 g沙盒网页版入口。">
+<meta name="keywords" content="g沙盒网页版入口,g沙盒网页版,沙盒游戏在线玩,g沙盒入口">
+<link rel="canonical" href="https://example.com/g-shabox-web/">
+<meta property="og:title" content="g沙盒网页版入口_免下载在线体验_沙盒游戏入口指南">
+<meta property="og:description" content="汇总 g沙盒网页版入口的可用方式、浏览器要求与沙盒玩法技巧，免下载也能体验自由建造。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "g沙盒网页版入口",
+  "url": "https://example.com/g-shabox-web/",
+  "description": "g沙盒网页版入口导航，提供免下载在线体验方式、浏览器运行要求与玩法攻略。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "g沙盒网页版入口",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#2563a8;
+    --brand-deep:#123a66;
+    --brand-soft:#e6f0fa;
+    --accent:#e8894a;
+    --accent-soft:#fdf1e7;
+    --ink:#1b2430;
+    --ink-2:#3f4a5a;
+    --muted:#66738a;
+    --line:#dbe3ee;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 6px 24px rgba(18,58,102,.09);
+    --shadow-lg:0 14px 40px rgba(18,58,102,.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(.95rem,.35vw + .9rem,1.05rem);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover,a:focus-visible{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  ::selection{background:var(--brand);color:#fff;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* ---------- header ---------- */
+  .site-head{
+    position:sticky;top:0;z-index:60;
+    background:rgba(246,249,252,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.6rem;
+    font-weight:800;font-size:1.15rem;color:var(--brand-deep);
+    letter-spacing:.02em;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none;}
+  .logo-mark{
+    width:36px;height:36px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--brand),#4b9ce0);
+    display:grid;place-items:center;color:#fff;font-weight:900;font-size:.95rem;
+    box-shadow:0 4px 12px rgba(37,99,168,.35);
+  }
+  .nav{margin-left:auto;display:flex;align-items:center;gap:.35rem;}
+  .nav a{
+    padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+    font-weight:600;font-size:.93rem;transition:.2s;
+  }
+  .nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--card);color:var(--brand-deep);
+    border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;
+    font-size:1rem;font-weight:700;cursor:pointer;
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:block;}
+    .nav{
+      position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);
+      flex-direction:column;align-items:stretch;gap:.2rem;
+      background:var(--card);border:1px solid var(--line);border-radius:14px;
+      padding:.6rem;box-shadow:var(--shadow-lg);
+      display:none;
+    }
+    .nav.open{display:flex;}
+    .nav a{padding:.7rem .9rem;}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#123a66 0%,#2563a8 55%,#3f8ed0 100%);
+    color:#fff;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% auto;width:52vw;height:52vw;
+    background:radial-gradient(circle at center,rgba(255,255,255,.22),transparent 62%);
+    border-radius:50%;pointer-events:none;
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.4rem;position:relative;z-index:2;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+    padding:.25rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.05em;
+  }
+  .hero h1{
+    font-size:clamp(1.75rem,3.6vw + .8rem,2.9rem);line-height:1.25;
+    margin:.9rem 0 .7rem;font-weight:800;letter-spacing:.01em;
+  }
+  .hero h1 em{font-style:normal;color:#ffd7b0;}
+  .hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.9);max-width:44ch;margin:0 0 1.5rem;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:var(--accent);color:#2a1503;box-shadow:0 8px 20px rgba(232,137,74,.38);}
+  .btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#f39a5e;}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45);}
+  .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px);}
+  .hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+  .hero-stats div strong{display:block;font-size:1.45rem;font-weight:800;color:#ffd7b0;line-height:1.2;}
+  .hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.82);}
+  .hero-card{
+    background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);
+    border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+  }
+  .hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;}
+  .hero-card .cap{margin:.8rem .2rem .2rem;font-size:.88rem;color:rgba(255,255,255,.9);}
+  @media (max-width:860px){
+    .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;gap:1.6rem;}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:3.2rem 0;}
+  section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .sec-head{max-width:70ch;margin-bottom:1.8rem;}
+  .sec-head .tag{
+    display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.12em;
+    color:var(--brand);background:var(--brand-soft);padding:.22rem .65rem;border-radius:6px;margin-bottom:.6rem;
+  }
+  h2{font-size:clamp(1.35rem,2vw + .7rem,1.95rem);line-height:1.3;margin:0 0 .5rem;font-weight:800;color:var(--brand-deep);}
+  h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:750;color:var(--ink);}
+  .sec-head p{color:var(--muted);margin:0;}
+
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.3rem;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.25rem;box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bfd6ee;}
+  .card p{color:var(--ink-2);margin:.4rem 0 0;font-size:.94rem;}
+  .card .ico{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand-deep);font-size:1.2rem;font-weight:800;margin-bottom:.75rem;
+  }
+
+  /* entry cards */
+  .entry-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;}
+  .entry{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;
+    transition:border-color .2s,box-shadow .2s,transform .2s;
+  }
+  .entry:hover{transform:translateY(-3px);border-color:var(--brand);box-shadow:var(--shadow-lg);}
+  .entry .top{display:flex;align-items:center;justify-content:space-between;gap:.5rem;}
+  .pill{font-size:.72rem;font-weight:800;padding:.2rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);}
+  .pill.warm{background:var(--accent-soft);color:#8a4a15;}
+  .entry h3{margin:.2rem 0 0;font-size:1.02rem;}
+  .entry p{margin:0;color:var(--ink-2);font-size:.9rem;}
+  .entry .acts{margin-top:auto;display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+  .mini-btn{
+    flex:1;text-align:center;font-size:.82rem;font-weight:700;padding:.42rem .6rem;
+    border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+    transition:.18s;
+  }
+  .mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+  .mini-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* filter + search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;}
+  .search-box{position:relative;flex:1 1 240px;min-width:200px;}
+  .search-box input{
+    width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:11px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.92rem;
+  }
+  .search-box::before{
+    content:"⌕";position:absolute;left:.75rem;top:50%;transform:translateY(-52%);
+    font-size:1.05rem;color:var(--muted);
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.38rem .85rem;border-radius:999px;font-size:.84rem;font-weight:700;cursor:pointer;transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .no-result{color:var(--muted);padding:1rem;font-size:.94rem;display:none;}
+
+  /* steps */
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem;}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.15rem 1.15rem 1.2rem;position:relative;box-shadow:var(--shadow);
+  }
+  .step::before{
+    counter-increment:s;content:"0" counter(s);
+    display:inline-block;font-size:.8rem;font-weight:900;color:var(--accent);
+    letter-spacing:.06em;margin-bottom:.35rem;
+  }
+  .step h3{font-size:1rem;}
+  .step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+  /* faq */
+  .faq-list{display:grid;gap:.7rem;max-width:900px;}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+  summary{
+    cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-deep);
+    list-style:none;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";font-size:1.2rem;color:var(--brand);font-weight:700;transition:transform .2s;}
+  details[open] summary::after{transform:rotate(45deg);}
+  details .ans{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.93rem;}
+
+  /* likes */
+  .like-row{display:flex;align-items:center;gap:.6rem;margin-top:.8rem;}
+  .like-btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.45rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.18s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:#8a4a15;background:var(--accent-soft);}
+  .like-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#2a1503;}
+
+  /* news */
+  .news-item{
+    display:flex;gap:1rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+  }
+  .news-item:last-child{border-bottom:0;}
+  .news-item img{width:132px;height:88px;object-fit:cover;border-radius:12px;flex:none;}
+  .news-item h3{font-size:1rem;margin:0 0 .25rem;}
+  .news-item p{font-size:.9rem;color:var(--ink-2);margin:0;}
+  .news-item .meta{font-size:.78rem;color:var(--muted);margin-top:.35rem;display:block;}
+  @media (max-width:520px){
+    .news-item{flex-direction:column;}
+    .news-item img{width:100%;height:auto;aspect-ratio:16/9;}
+  }
+
+  /* cta band */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+    color:#fff;border-radius:22px;padding:2.2rem;text-align:center;box-shadow:var(--shadow-lg);
+  }
+  .cta h2{color:#fff;margin-bottom:.5rem;}
+  .cta p{color:rgba(255,255,255,.88);max-width:60ch;margin:0 auto 1.3rem;}
+
+  /* footer */
+  .site-foot{
+    background:#0f2b4a;color:#c7d7ea;padding:2.6rem 0 1.4rem;margin-top:0;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+  .site-foot h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;font-weight:800;letter-spacing:.04em;}
+  .site-foot p{font-size:.86rem;color:#a9c0d8;margin:0 0 .6rem;}
+  .site-foot ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+  .site-foot li a{color:#c7d7ea;font-size:.86rem;}
+  .site-foot li a:hover{color:#ffd7b0;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+    display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+    font-size:.8rem;color:#8fa8c2;
+  }
+  @media (max-width:860px){ .foot-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:520px){ .foot-grid{grid-template-columns:1fr;} }
+
+  /* toast + top button */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#123a66;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+    font-size:.88rem;font-weight:700;box-shadow:var(--shadow-lg);
+    opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.2rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  .reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease;}
+  .reveal.in{opacity:1;transform:none;}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="g沙盒网页版入口 首页">
+      <span class="logo-mark" aria-hidden="true">G</span>
+      <span>g沙盒网页版入口</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#entry">入口速览</a>
+      <a href="#guide">在线运行</a>
+      <a href="#play">玩法解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#news">动态资讯</a>
+      <a href="#about">关于本站</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">免下载 · 浏览器直开 · 随时存档</span>
+        <h1 id="heroTitle">g沙盒网页版入口：<em>不装客户端</em>也能玩的自由沙盒</h1>
+        <p class="lead">这里整理了当前可用的 g沙盒网页版入口信息、浏览器运行要求与操作技巧。打开页面即可查看各个入口的适配情况，挑选最适合自己设备的那一个，快速进入沙盒世界开始搭建。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#entry">查看入口速览</a>
+          <a class="btn btn-ghost" href="#guide">了解运行要求</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6 类</strong><span>入口线路类型</span></div>
+          <div><strong>12 项</strong><span>常见问题解答</span></div>
+          <div><strong>4 步</strong><span>网页版启动流程</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/gshabox-hero/900/560" alt="g沙盒网页版入口页面中的自由建造场景示意，方块地形与角色在浏览器中运行" loading="eager" width="900" height="560">
+        <p class="cap">浏览器端沙盒场景示意：无需安装，加载完成即可进入自由搭建模式。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">ENTRY</span>
+        <h2 id="entryTitle">g沙盒网页版入口速览</h2>
+        <p>不同设备的打开方式差别不小。下面按线路类型列出常用入口，并给出适配建议，可按关键词筛选，也可以直接搜索你关心的入口名称。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <label for="entrySearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索入口</label>
+          <input id="entrySearch" type="search" placeholder="搜索入口名称或特点，例如：低配、手机、免登录" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="入口类型筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="mobile">移动端</button>
+          <button class="chip" data-filter="desktop">桌面端</button>
+          <button class="chip" data-filter="lite">低配设备</button>
+          <button class="chip" data-filter="social">多人联机</button>
+        </div>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-cat="mobile social" data-tags="移动端 手机 多人 免下载">
+          <div class="top"><span class="pill">移动端优先</span><span class="pill warm">推荐</span></div>
+          <h3>手机浏览器直连入口</h3>
+          <p>适配竖屏与横屏，触控按钮已优化，适合通勤路上随手搭一会儿。建议使用 Safari 或 Chrome 最新版。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-手机浏览器直连">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="desktop" data-tags="桌面端 键盘 鼠标 大屏">
+          <div class="top"><span class="pill">桌面端</span></div>
+          <h3>PC 浏览器高速入口</h3>
+          <p>支持 WASD 移动与鼠标视角，帧率稳定，适合长时间建造大型结构，建议窗口化运行并关闭省电模式。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-PC浏览器高速">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="lite" data-tags="低配 轻量 省流量 老旧设备">
+          <div class="top"><span class="pill">低配友好</span></div>
+          <h3>轻量省流入口</h3>
+          <p>降低贴图精度与粒子数量，老旧笔记本与千元机也能流畅进入，加载体积更小，弱网环境更从容。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-轻量省流">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="social mobile desktop" data-tags="多人 联机 好友 房间">
+          <div class="top"><span class="pill">多人联机</span><span class="pill warm">热门</span></div>
+          <h3>好友房间入口</h3>
+          <p>通过房间码邀请好友进入同一沙盒世界，适合课堂小组协作与周末聚会，房间人数与时限以页面显示为准。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-好友房间">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="desktop lite" data-tags="离线 缓存 断网 上课">
+          <div class="top"><span class="pill">离线缓存</span></div>
+          <h3>离线缓存入口</h3>
+          <p>首次加载后自动缓存核心资源，断网时仍可继续搭建草稿，联网后同步存档，适合网络不稳定的场景。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-离线缓存">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="mobile lite" data-tags="平板 触屏 绘画 创作">
+          <div class="top"><span class="pill">平板创作</span></div>
+          <h3>触屏创作入口</h3>
+          <p>为平板与手写笔优化，支持双指缩放与长按取色，做方块造型与场景草图更加顺手，界面更简洁。</p>
+          <div class="acts">
+            <button class="mini-btn js-copy" data-copy="g沙盒网页版入口-触屏创作">复制入口名</button>
+            <button class="mini-btn js-fav" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的入口，换个关键词试试，比如“手机”或“联机”。</p>
+
+      <div class="like-row reveal">
+        <button class="like-btn" id="likeBtn" aria-pressed="false">
+          <span aria-hidden="true">♥</span> 这条入口指南有帮助
+          <span id="likeCount">1284</span>
+        </button>
+        <span style="font-size:.84rem;color:var(--muted);">点击表示对 g沙盒网页版入口 指南的认可</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">RUN</span>
+        <h2 id="guideTitle">打开 g沙盒网页版入口前要知道的几件事</h2>
+        <p>网页版沙盒的运行效果，很大程度上取决于浏览器版本、网络状况与设备内存。按下面的步骤逐项检查，可以少走很多弯路。</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card reveal">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>浏览器是第一步门槛</h3>
+          <p>优先使用近两年发布的主流浏览器，并保持自动更新。老旧内核浏览器会出现画面卡顿、按键无响应、存档写入失败等问题。打开入口后若白屏超过三十秒，先强制刷新一次，再考虑更换浏览器。手机端尽量关闭后台应用，为浏览器留出足够内存。</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>网络与加载策略</h3>
+          <p>g沙盒网页版入口首屏加载通常包含地形资源与音效文件，建议在稳定的无线网络下完成第一次加载。加载过程中不要把页面切到后台，否则浏览器可能暂停脚本进程导致卡在进度条。若反复加载失败，可尝试清空站点缓存后重新进入。</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>存档与账号的常识</h3>
+          <p>大多数网页版沙盒把草稿保存在浏览器本地存储中，清空浏览数据会影响存档。建议在完成较大工程后手动导出一次备份，或者直接使用带账号体系的入口，让作品跟随账号而不是跟随设备。多人房间里的作品默认只对房间成员可见。</p>
+        </div>
+        <div class="card reveal">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>操作手感与键位</h3>
+          <p>桌面端可用键盘移动、鼠标转视角，滚轮切换方块。移动端则依赖虚拟摇杆与右侧功能键，初次进入建议在设置里调低灵敏度，再逐步提高。屏幕边缘的误触可以通过横屏加全屏的方式缓解，平板用户还可以配合手写笔做精细放置。</p>
+        </div>
+      </div>
+
+      <h3 style="margin:2.2rem 0 .9rem;color:var(--brand-deep);font-size:1.15rem;">四步进入沙盒世界</h3>
+      <div class="steps">
+        <div class="step reveal">
+          <h3>选择入口线路</h3>
+          <p>根据设备选择移动端、桌面端或轻量入口，不追求最高画质，先保证能稳定进入。</p>
+        </div>
+        <div class="step reveal">
+          <h3>等待资源预载</h3>
+          <p>完整走完进度条，不要中途切换标签页，预载完成后操作延迟会明显下降。</p>
+        </div>
+        <div class="step reveal">
+          <h3>调整画质与键位</h3>
+          <p>进入设置面板，按设备性能选择渲染距离与粒子效果，确认键位与灵敏度顺手。</p>
+        </div>
+        <div class="step reveal">
+          <h3>创建房间或单机创作</h3>
+          <p>先建一个空白世界熟悉手感，再尝试多人房间协作，最后把作品导出备份。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="play" aria-labelledby="playTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">PLAY</span>
+        <h2 id="playTitle">网页版沙盒的玩法与创作方向</h2>
+        <p>沙盒的乐趣不在于完成任务，而在于把想法变成可站立、可通行、可交互的空间。以下方向适合新手从零开始建立信心。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card reveal">
+          <h3>地形与建筑搭建</h3>
+          <p>从一块平地开始，先定尺寸再铺地基，用不同方块区分承重结构与装饰面。层高、走道宽度与采光开口提前规划，后期修改成本会低很多。网页版支持逐层撤销，不必担心试错。</p>
+        </article>
+        <article class="card reveal">
+          <h3>机关与逻辑组合</h3>
+          <p>利用可交互方块搭建自动门、升降平台与简易计时装置，把物理规则当作工具而不是障碍。建议先在单机世界验证逻辑，确认稳定后再放到多人房间中演示。</p>
+        </article>
+        <article class="card reveal">
+          <h3>场景叙事与摄影</h3>
+          <p>把沙盒当作场景编辑器，用光影角度、视角高度与配色统一画面基调。完成作品后切换至观察视角，配合时间设置拍摄静态画面，记录你的建造进度。</p>
+        </article>
+        <article class="card reveal">
+          <h3>多人协作分工</h3>
+          <p>房间内按区域划分职责，一人负责地形，一人负责建筑结构，一人负责装饰与灯光，避免同时改动同一区域造成覆盖。用聊天或标记功能同步进度，效率更高。</p>
+        </article>
+        <article class="card reveal">
+          <h3>教学与演示用途</h3>
+          <p>网页版入口无需安装的特性，让它在课堂演示、社团活动和线上分享中很受欢迎。准备一个结构清晰的小型示范场景，比临时搭建更有说服力。</p>
+        </article>
+        <article class="card reveal">
+          <h3>存档管理与迁移</h3>
+          <p>定期导出世界文件并按日期命名，重要节点单独保留一份。换设备前先确认账号登录状态，或提前导出到本地，避免存档只留在旧浏览器里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">g沙盒网页版入口常见问题</h2>
+        <p>点击问题展开答案，内容根据玩家反馈整理，覆盖入口打不开、卡顿、存档与联机等高频疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <details open>
+          <summary>为什么我点开 g沙盒网页版入口后一直转圈？</summary>
+          <div class="ans">多数情况是首屏资源没有加载完整。请确认网络稳定，关闭其他占用带宽的页面，然后刷新重试；如果仍无反应，清理该站点缓存或更换浏览器。加载过程中保持页面在前台，能显著降低卡住概率。</div>
+        </details>
+        <details>
+          <summary>网页版和客户端体验差距大吗？</summary>
+          <div class="ans">网页版在操作响应与画面精细度上略低于客户端，但免安装、跨设备、随时打开的便利性更突出。对建造类玩法来说，中小型场景几乎感觉不到差别，超大型地形则建议降低渲染距离。</div>
+        </details>
+        <details>
+          <summary>手机能流畅运行吗，有哪些设置建议？</summary>
+          <div class="ans">中高端手机使用移动端入口可以稳定运行。建议横屏全屏、关闭后台应用、把渲染距离调到中低档，并关闭部分粒子效果。千元机优先选择轻量省流入口，体验会明显更顺。</div>
+        </details>
+        <details>
+          <summary>存档会丢吗，怎么备份？</summary>
+          <div class="ans">本地存储型入口的存档依附于当前浏览器，清理缓存会一并清除。建议在完成关键工程后手动导出备份文件，并优先使用支持账号同步的入口，让存档跟随账号迁移。</div>
+        </details>
+        <details>
+          <summary>多人房间进不去是什么原因？</summary>
+          <div class="ans">通常与房间人数已满、房间码过期或双方版本不一致有关。先确认房间码输入无误，再检查页面是否有版本更新提示。若多次失败，可以新建房间重新邀请。</div>
+        </details>
+        <details>
+          <summary>使用网页入口需要付费吗？</summary>
+          <div class="ans">本页整理的入口信息本身免费阅读。具体线路是否提供付费加速、扩展容量或主题素材，以各入口页面的说明为准，建议在使用前先了解清楚，避免重复开通。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">NEWS</span>
+        <h2 id="newsTitle">沙盒网页端动态与观察</h2>
+        <p>围绕 g沙盒网页版入口的使用体验，记录一些值得留意的变化与经验总结。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <div class="news-item reveal">
+            <img src="https://picsum.photos/seed/gshabox-news1/320/220" alt="浏览器沙盒加载进度界面示意，展示 g沙盒网页版入口的资源预载过程" loading="lazy" width="320" height="220">
+            <div>
+              <h3>首屏预载优化进一步缩短等待</h3>
+              <p>近期多个入口线路对地形资源做了分块加载，进度条走完后进入世界的等待明显减少，低配设备的首次进入体验改善最明显。</p>
+              <span class="meta">2026 年 11 月 · 体验观察</span>
+            </div>
+          </div>
+          <div class="news-item reveal">
+            <img src="https://picsum.photos/seed/gshabox-news2/320/220" alt="多人协作场景示意，玩家在 g沙盒网页版入口的房间中共同搭建结构" loading="lazy" width="320" height="220">
+            <div>
+              <h3>房间码邀请成为联机主流方式</h3>
+              <p>相比公开房间，房间码形式的私密空间更受欢迎。发起者可以控制成员上限与可编辑权限，适合小组创作与线下活动同步进行。</p>
+              <span class="meta">2026 年 10 月 · 联机实践</span>
+            </div>
+          </div>
+          <div class="news-item reveal">
+            <img src="https://picsum.photos/seed/gshabox-news3/320/220" alt="平板端沙盒创作界面示意，触屏双指缩放与方块放置操作" loading="lazy" width="320" height="220">
+            <div>
+              <h3>触屏操作细节持续打磨</h3>
+              <p>平板入口新增了长按取色与快捷撤销，误触概率下降。手写笔用户建议开启高精度放置模式，做小型装饰件时更稳。</p>
+              <span class="meta">2026 年 9 月 · 交互更新</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal" style="align-self:start;">
+          <h3>使用建议速记</h3>
+          <p>把 g沙盒网页版入口加入浏览器书签，避免每次靠搜索寻找，也能减少误入仿冒页面的风险。</p>
+          <p>固定使用一到两个常用线路即可，频繁切换可能造成缓存重复占用空间，反而拖慢加载。</p>
+          <p>重要作品坚持“先导出、再上传”，本地备份是应对浏览器数据清理最稳妥的做法。</p>
+          <p>多人协作时先约定区域与时间，减少同时修改同一地块造成的冲突与返工。</p>
+          <p>遇到明显卡顿，先降渲染距离，再考虑关闭音效，最后才调整画面精度，顺序不同体验差别很大。</p>
+          <div class="like-row">
+            <button class="like-btn js-like-second" aria-pressed="false"><span aria-hidden="true">👍</span> 有用 <span id="likeCount2">862</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag">ABOUT</span>
+        <h2 id="aboutTitle">关于这份 g沙盒网页版入口指南</h2>
+        <p>我们希望把分散的入口信息、运行常识与玩法经验集中在一页之内，让第一次接触网页版沙盒的玩家也能顺利上手，不必在多个页面之间反复跳转。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>内容维护方式</h3>
+          <p>页面内容按设备类型与使用场景持续整理，遇到入口状态变化会及时更新描述，尽量保证说明与实际体验一致。</p>
+        </div>
+        <div class="card reveal">
+          <h3>阅读与反馈</h3>
+          <p>如发现描述与实际体验不符，可以通过页面底部的反馈入口告知，我们会重新核对该线路的适配情况。</p>
+        </div>
+        <div class="card reveal">
+          <h3>使用边界提醒</h3>
+          <p>请合理安排游玩时间，避免在课堂、会议与作业时段长时间停留；未成年人使用应由监护人陪同并控制时长。</p>
+        </div>
+      </div>
+
+      <div class="cta reveal" style="margin-top:2rem;">
+        <h2>准备好进入沙盒世界了吗</h2>
+        <p>回到入口速览，按你的设备选一条线路，四步之内就能开始搭建属于自己的世界。</p>
+        <div class="btn-row" style="justify-content:center;">
+          <a class="btn btn-primary" href="#entry">回到入口速览</a>
+          <a class="btn btn-ghost" href="#faq" style="border-color:rgba(255,255,255,.5);">查看常见问题</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>g沙盒网页版入口</h4>
+        <p>集中整理 g沙盒网页版入口的可用线路、浏览器运行要求与沙盒玩法经验，帮助玩家免下载进入自由建造世界。</p>
+        <p style="color:#7f9ab6;">页面信息整理于 2026 年 12 月，具体以各入口实际情况为准。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#entry">入口速览</a></li>
+          <li><a href="#guide">在线运行</a></li>
+          <li><a href="#play">玩法解析</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li><a href="#entry">g沙盒网页版</a></li>
+          <li><a href="#guide">沙盒游戏在线玩</a></li>
+          <li><a href="#entry">g沙盒入口</a></li>
+          <li><a href="#faq">网页版沙盒存档</a></li>
+          <li><a href="#play">沙盒联机房间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#guide">浏览器兼容说明</a></li>
+          <li><a href="#guide">低配设备优化</a></li>
+          <li><a href="#faq">存档备份方法</a></li>
+          <li><a href="#about">内容反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 g沙盒网页版入口 指南页 · 仅作信息整理与使用经验分享</span>
+      <span>关键词：g沙盒网页版入口 · 沙盒游戏在线玩</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 入口筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryGrid .entry'));
+  var searchInput = document.getElementById('entrySearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    entries.forEach(function(el){
+      var cat = el.getAttribute('data-cat') || '';
+      var text = (el.textContent + ' ' + (el.getAttribute('data-tags')||'')).toLowerCase();
+      var okCat = currentFilter === 'all' || cat.indexOf(currentFilter) !== -1;
+      var okText = q === '' || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.js-fav')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏该入口' : '已收藏该入口，方便下次查找');
+    });
+  });
+
+  /* 复制入口名 */
+  Array.prototype.slice.call(document.querySelectorAll('.js-copy')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || '';
+      function done(){
+        showToast('已复制：' + text);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          showToast('复制失败，请手动选择文本');
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动选择文本'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var base = parseInt(likeCount.textContent, 10);
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    likeBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    likeCount.textContent = on ? base : base + 1;
+    if(!on) showToast('感谢你的认可，已记录');
+  });
+
+  var likeBtn2 = document.querySelector('.js-like-second');
+  if(likeBtn2){
+    var lc2 = document.getElementById('likeCount2');
+    var base2 = parseInt(lc2.textContent, 10);
+    likeBtn2.addEventListener('click', function(){
+      var on = likeBtn2.getAttribute('aria-pressed') === 'true';
+      likeBtn2.setAttribute('aria-pressed', on ? 'false' : 'true');
+      lc2.textContent = on ? base2 : base2 + 1;
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动渐显 */
+  var reveals = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(item){
+        if(item.isIntersecting){
+          item.target.classList.add('in');
+          io.unobserve(item.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  }else{
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
